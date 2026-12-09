@@ -43,11 +43,11 @@ let shortSymbolsKeySet: [[Key]] = [
     [hash, ampersand, plus, minus, slash, asterisk, dollar, question],
     [leftParen, rightParen, lessThan, greaterThan, backtick, apostrophe, quote, exclamation],
     [colon, semicolon, percent, equal, underDash, comma, period, at],
-    [changeToNumbers, changeToLastLetters, longSpace, enter, backSpace]
+    [changeToLastLetters, changeToNumbers, longSpace, enter, backSpace]
 ]
 
 let longSymbolsKeySet: [[Key]] = [
-    [hash, ampersand, plus, minus, slash, asterisk, dollar, question, changeToNumbers, changeToLastLetters],
+    [hash, ampersand, plus, minus, slash, asterisk, dollar, question, changeToLastLetters, changeToNumbers],
     [leftParen, rightParen, lessThan, greaterThan, backtick, apostrophe, quote, exclamation, enter, backSpace],
     [colon, semicolon, percent, equal, underDash, comma, period, at, shortSpace]
 ]
