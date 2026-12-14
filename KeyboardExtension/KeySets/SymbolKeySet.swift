@@ -72,10 +72,10 @@ private let pipe = SymbolKey(first: "|")
 private let tilde = SymbolKey(first: "~")
 
 let shortNumbersKeySet: [[Key]] = [
-    [dollar, _1, _2, _3, question],
-    [pipe, _4, _5, _6, exclamation],
-    [tilde, _7, _8, _9, at],
-    [changeToSymbolsFromNumbers, changeToLastLetters, tinySpace, _0, period, enter, backSpace]
+    [_1, _2, _3, dollar, question],
+    [_4, _5, _6, pipe, exclamation],
+    [_7, _8, _9, tilde, at],
+    [changeToLastLetters, changeToSymbolsFromNumbers, _0, tinySpace, period, enter, backSpace]
 ]
 
 // The number pad needs four rows, so landscape uses the same layout.
